@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+    </style>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="shortcut icon" href="./assets/logo/logo1.png" type="image/x-icon">
+    <title>ShopCart</title>
+</head>
+
+<body>
+    <div class="info-cont flex">
+
+        <div class="phone flex">
+            <img src="./assets/icons/phone.svg" height="16px" alt="phone-icon">
+            <div>+001234567890</div>
+        </div>
+
+        <div>Get 50% Off on Selected Items &nbsp; &nbsp;| &nbsp; &nbsp; &nbsp;Shop Now!</div>
+
+        <div class="select-cont flex">
+            <div>
+                <select name="lang" id="lang" class="dropdown">
+                    <option selected value="english">English</option>
+                    <option value="hindi">Hindi</option>
+                    <option value="bangla">Bangla</option>
+                    <option value="arabic">Arabic</option>
+                </select>
+            </div>
+            <div>
+                <select name="country" id="country" class="dropdown">
+                    <option selected value="India">India</option>
+                    <option value="USA">USA</option>
+                    <option value="Dhaka">Dhaka</option>
+                </select>
+            </div>
+        </div>
+
+    </div>
+
+    <nav class="flex">
+        <div>
+            <img src="./assets/logo/logo2.svg" height="44px" alt="logo">
+        </div>
+
+        <div class="flex cat-cont">
+            <div class="flex cat">
+                <div>Category</div>
+                <div><img src="./assets/icons/arrow.svg" alt=""></div>
+            </div>
+
+            <div>Deals</div>
+            <div>What's New</div>
+            <div>Delivery</div>
+        </div>
+
+        <div class="flex search-div">
+            <div><input class="search-field" type="search" placeholder="Search Product"></div>
+            <div class="flex" style="justify-content: center; align-items:center;"><img src="./assets/icons/search.svg" height="20px" alt="search"></div>
+        </div>
+
+        <div class="flex prof-cont">
+            <div class="flex acc">
+                <img src="./assets/icons/profile.png" height="24px" alt="profile-icon">
+                <div>Account</div>
+            </div>
+            <div class="flex acc">
+                <img src="./assets/icons/cart.png" height="24px" alt="">
+                <div>
+                    Cart
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <div class="big-img flex">
+            <div class="flex img-p-cont">
+                <div class="img-head ">Shopping and
+                    Department store.</div>
+                    <div class="img-text">Shopping is a bit of a relaxing hobby for me, which is sometimes troubling for the bank balance.</div>
+                    <div><button>Learn More</button></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="flex pro-cont">
+
+            <div class="flex pro-box">
+
+                <div class="pro-head">
+                    Shop Our Top Catagories
+                </div>
+
+                <div class="flex top-cont">
+
+                    <div class="flex top ">
+                        <img src="./assets/other-imgs/63e8c4e570738029a725e686_Furniture-min.png" alt="">
+                        <div class="absolute">
+                            Furniture
+                        </div>
+                    </div>
+                    <div class="flex top">
+                        <img src="./assets/other-imgs/63e8c4e52d6553668075697e_hand bag-min.png" alt="">
+                        <div class="absolute">
+                            Hand Bag
+                        </div>
+                    </div>
+                    <div class="flex top">
+                        <img src="./assets/other-imgs/63e8c4e460afc22b7ea53520_books-min.png" alt="">
+                        <div class="absolute">
+                            Books
+                        </div>
+                    </div>
+                    <div class="flex top">
+                        <img src="./assets/other-imgs/63e8c4e754ac2e32897cb53b_tech-min.png" alt="">
+                        <div class="absolute">
+                            Tech
+                        </div>
+                    </div>
+                    <div class="flex top">
+                        <img src="./assets/other-imgs/63e8c4e64b769118272f244f_sneakers-min.png" alt="">
+                        <div class="absolute">
+                            Sneakers
+                        </div>
+                    </div>
+                    <div class="flex top">
+                        <img src="./assets/other-imgs/63e8c4e71eb4ad6d07e7568f_travel-min.png" alt="">
+                        <div class="absolute">
+                            Travel
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <div class="pro-head">
+                    Todays Best Deals for you!
+                </div>
+                
+                <div class="flex pro-name-cont">
+                    <div class="pro-name">Gadget</div>
+                    <div class="pro-name">Fashion</div>
+                    <div class="pro-name">Toys</div>
+                    <div class="pro-name">Education</div>
+                    <div class="pro-name">Beauty</div>
+                    <div class="pro-name">Fitness</div>
+                    <div class="pro-name">Furniture</div>
+                    <div class="pro-name">Sneakers</div>
+                </div>
+
+                <div class="flex deal-cont">
+                    <div class="flex deal-box">
+
+                        <div class="flex deal-main">
+
+                            <div class="flex deal-img-box">
+                                <img src="./assets/deal-imgs/63e8c4e68b497e229146b818_leptop sleeve-min.png" alt="">
+                                <div class="flex save-icon"><img src="./assets/icons/save.svg" alt=""></div>
+                            </div>
+                            <div class="flex deal-detail">
+                                <div class="deal-head">Laptop sleeve MacBook</div>
+                                <div class="price">$59.00</div>
+                            </div>
+
+                            <div class="deal-text">Organic Cotton, fairtrade certified</div>
+
+                            <div class="flex" style="gap:6px;">
+                                <div class="flex" style="gap:4px;">
+
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                </div>
+                                <div class="deal-text">
+                                    (121)
+                                </div>
+                            </div>
+
+                            <div class="add"><button>Add to Cart</button></div>
+                        </div>
+                        <div class="flex deal-main">
+
+                            <div class="flex deal-img-box">
+                                <img src="./assets/deal-imgs/63e8c4e68b497e229146b818_leptop sleeve-min.png" alt="">
+                                <div class="flex save-icon"><img src="./assets/icons/save.svg" alt=""></div>
+                            </div>
+                            <div class="flex deal-detail">
+                                <div class="deal-head">Laptop sleeve MacBook</div>
+                                <div class="price">$59.00</div>
+                            </div>
+
+                            <div class="deal-text">Organic Cotton, fairtrade certified</div>
+
+                            <div class="flex" style="gap:6px;">
+                                <div class="flex" style="gap:4px;">
+
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                </div>
+                                <div class="deal-text">
+                                    (121)
+                                </div>
+                            </div>
+
+                            <div class="add"><button>Add to Cart</button></div>
+                        </div>
+                        <div class="flex deal-main">
+
+                            <div class="flex deal-img-box">
+                                <img src="./assets/deal-imgs/63e8c4e68b497e229146b818_leptop sleeve-min.png" alt="">
+                                <div class="flex save-icon"><img src="./assets/icons/save.svg" alt=""></div>
+                            </div>
+                            <div class="flex deal-detail">
+                                <div class="deal-head">Laptop sleeve MacBook</div>
+                                <div class="price">$59.00</div>
+                            </div>
+
+                            <div class="deal-text">Organic Cotton, fairtrade certified</div>
+
+                            <div class="flex" style="gap:6px;">
+                                <div class="flex" style="gap:4px;">
+
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                </div>
+                                <div class="deal-text">
+                                    (121)
+                                </div>
+                            </div>
+
+                            <div class="add"><button>Add to Cart</button></div>
+                        </div>
+                        <div class="flex deal-main">
+
+                            <div class="flex deal-img-box">
+                                <img src="./assets/deal-imgs/63e8c4e68b497e229146b818_leptop sleeve-min.png" alt="">
+                                <div class="flex save-icon"><img src="./assets/icons/save.svg" alt=""></div>
+                            </div>
+                            <div class="flex deal-detail">
+                                <div class="deal-head">Laptop sleeve MacBook</div>
+                                <div class="price">$59.00</div>
+                            </div>
+
+                            <div class="deal-text">Organic Cotton, fairtrade certified</div>
+
+                            <div class="flex" style="gap:6px;">
+                                <div class="flex" style="gap:4px;">
+
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                </div>
+                                <div class="deal-text">
+                                    (121)
+                                </div>
+                            </div>
+
+                            <div class="add"><button>Add to Cart</button></div>
+                        </div>
+                    </div>
+                    <div class="flex deal-box">
+
+                        <div class="flex deal-main">
+
+                            <div class="flex deal-img-box">
+                                <img src="./assets/deal-imgs/63e8c4e68b497e229146b818_leptop sleeve-min.png" alt="">
+                                <div class="flex save-icon"><img src="./assets/icons/save.svg" alt=""></div>
+                            </div>
+                            <div class="flex deal-detail">
+                                <div class="deal-head">Laptop sleeve MacBook</div>
+                                <div class="price">$59.00</div>
+                            </div>
+
+                            <div class="deal-text">Organic Cotton, fairtrade certified</div>
+
+                            <div class="flex" style="gap:6px;">
+                                <div class="flex" style="gap:4px;">
+
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                </div>
+                                <div class="deal-text">
+                                    (121)
+                                </div>
+                            </div>
+
+                            <div class="add"><button>Add to Cart</button></div>
+                        </div>
+                        <div class="flex deal-main">
+
+                            <div class="flex deal-img-box">
+                                <img src="./assets/deal-imgs/63e8c4e68b497e229146b818_leptop sleeve-min.png" alt="">
+                                <div class="flex save-icon"><img src="./assets/icons/save.svg" alt=""></div>
+                            </div>
+                            <div class="flex deal-detail">
+                                <div class="deal-head">Laptop sleeve MacBook</div>
+                                <div class="price">$59.00</div>
+                            </div>
+
+                            <div class="deal-text">Organic Cotton, fairtrade certified</div>
+
+                            <div class="flex" style="gap:6px;">
+                                <div class="flex" style="gap:4px;">
+
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                </div>
+                                <div class="deal-text">
+                                    (121)
+                                </div>
+                            </div>
+
+                            <div class="add"><button>Add to Cart</button></div>
+                        </div>
+                        <div class="flex deal-main">
+
+                            <div class="flex deal-img-box">
+                                <img src="./assets/deal-imgs/63e8c4e68b497e229146b818_leptop sleeve-min.png" alt="">
+                                <div class="flex save-icon"><img src="./assets/icons/save.svg" alt=""></div>
+                            </div>
+                            <div class="flex deal-detail">
+                                <div class="deal-head">Laptop sleeve MacBook</div>
+                                <div class="price">$59.00</div>
+                            </div>
+
+                            <div class="deal-text">Organic Cotton, fairtrade certified</div>
+
+                            <div class="flex" style="gap:6px;">
+                                <div class="flex" style="gap:4px;">
+
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                </div>
+                                <div class="deal-text">
+                                    (121)
+                                </div>
+                            </div>
+
+                            <div class="add"><button>Add to Cart</button></div>
+                        </div>
+                        <div class="flex deal-main">
+
+                            <div class="flex deal-img-box">
+                                <img src="./assets/deal-imgs/63e8c4e68b497e229146b818_leptop sleeve-min.png" alt="">
+                                <div class="flex save-icon"><img src="./assets/icons/save.svg" alt=""></div>
+                            </div>
+                            <div class="flex deal-detail">
+                                <div class="deal-head">Laptop sleeve MacBook</div>
+                                <div class="price">$59.00</div>
+                            </div>
+
+                            <div class="deal-text">Organic Cotton, fairtrade certified</div>
+
+                            <div class="flex" style="gap:6px;">
+                                <div class="flex" style="gap:4px;">
+
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                </div>
+                                <div class="deal-text">
+                                    (121)
+                                </div>
+                            </div>
+
+                            <div class="add"><button>Add to Cart</button></div>
+                        </div>
+                    </div>
+                    <div class="flex deal-box">
+
+                        <div class="flex deal-main">
+
+                            <div class="flex deal-img-box">
+                                <img src="./assets/deal-imgs/63e8c4e68b497e229146b818_leptop sleeve-min.png" alt="">
+                                <div class="flex save-icon"><img src="./assets/icons/save.svg" alt=""></div>
+                            </div>
+                            <div class="flex deal-detail">
+                                <div class="deal-head">Laptop sleeve MacBook</div>
+                                <div class="price">$59.00</div>
+                            </div>
+
+                            <div class="deal-text">Organic Cotton, fairtrade certified</div>
+
+                            <div class="flex" style="gap:6px;">
+                                <div class="flex" style="gap:4px;">
+
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                </div>
+                                <div class="deal-text">
+                                    (121)
+                                </div>
+                            </div>
+
+                            <div class="add"><button>Add to Cart</button></div>
+                        </div>
+                        <div class="flex deal-main">
+
+                            <div class="flex deal-img-box">
+                                <img src="./assets/deal-imgs/63e8c4e68b497e229146b818_leptop sleeve-min.png" alt="">
+                                <div class="flex save-icon"><img src="./assets/icons/save.svg" alt=""></div>
+                            </div>
+                            <div class="flex deal-detail">
+                                <div class="deal-head">Laptop sleeve MacBook</div>
+                                <div class="price">$59.00</div>
+                            </div>
+
+                            <div class="deal-text">Organic Cotton, fairtrade certified</div>
+
+                            <div class="flex" style="gap:6px;">
+                                <div class="flex" style="gap:4px;">
+
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                </div>
+                                <div class="deal-text">
+                                    (121)
+                                </div>
+                            </div>
+
+                            <div class="add"><button>Add to Cart</button></div>
+                        </div>
+                        <div class="flex deal-main">
+
+                            <div class="flex deal-img-box">
+                                <img src="./assets/deal-imgs/63e8c4e68b497e229146b818_leptop sleeve-min.png" alt="">
+                                <div class="flex save-icon"><img src="./assets/icons/save.svg" alt=""></div>
+                            </div>
+                            <div class="flex deal-detail">
+                                <div class="deal-head">Laptop sleeve MacBook</div>
+                                <div class="price">$59.00</div>
+                            </div>
+
+                            <div class="deal-text">Organic Cotton, fairtrade certified</div>
+
+                            <div class="flex" style="gap:6px;">
+                                <div class="flex" style="gap:4px;">
+
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                </div>
+                                <div class="deal-text">
+                                    (121)
+                                </div>
+                            </div>
+
+                            <div class="add"><button>Add to Cart</button></div>
+                        </div>
+                        <div class="flex deal-main">
+
+                            <div class="flex deal-img-box">
+                                <img src="./assets/deal-imgs/63e8c4e68b497e229146b818_leptop sleeve-min.png" alt="">
+                                <div class="flex save-icon"><img src="./assets/icons/save.svg" alt=""></div>
+                            </div>
+                            <div class="flex deal-detail">
+                                <div class="deal-head">Laptop sleeve MacBook</div>
+                                <div class="price">$59.00</div>
+                            </div>
+
+                            <div class="deal-text">Organic Cotton, fairtrade certified</div>
+
+                            <div class="flex" style="gap:6px;">
+                                <div class="flex" style="gap:4px;">
+
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                    <div>
+                                        <img src="./assets/icons/63e9d9ee08987e0ffb064bca_Star.svg" alt="">
+                                    </div>
+                                </div>
+                                <div class="deal-text">
+                                    (121)
+                                </div>
+                            </div>
+
+                            <div class="add"><button>Add to Cart</button></div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+
+    <div class="flex foot-cont">
+        <div class="flex foot">
+            <div class="flex foot-a1">
+                <div><img src="./assets/logo/logo2.svg" height="44px" alt="logo"></div>
+                <div style="margin: 14px 0px 24px 0px;">Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit.</div>
+                <div class="heading">Accepted Payments</div>
+                <div class="flex pay-cont">
+                    <div class="pay-box flex">
+                        <div class="pay flex"><img src="./assets/other-logos/stripe.png" height="18px" alt=""></div>
+                        <div class="pay flex"><img src="./assets/other-logos/visa.png" height="14px" alt=""></div>
+                        <div class="pay flex"><img src="./assets/other-logos/mastercard.png" height="23px" alt=""></div>
+                        <div class="pay flex"><img src="./assets/other-logos/amazon.png" height="12px" alt=""></div>
+                    </div>
+                    <div class="pay-box flex">
+                        <div class="pay flex"><img src="./assets/other-logos/klarna.png" height="12px" alt=""></div>
+                        <div class="pay flex"><img src="./assets/other-logos/paypal.png" height="23px" alt=""></div>
+                        <div class="pay flex"><img src="./assets/other-logos/applepay.png" height="18px" alt=""></div>
+                        <div class="pay flex"><img src="./assets/other-logos/gpay.png" height="17px" alt=""></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex foot-a2">
+                <div class="heading">Department</div>
+                <span>Fashion</span>
+                <span>Education Product</span>
+                <span>Frozen Food</span>
+                <span>Beverages</span>
+                <span>Organic Grocery</span>
+                <span>Office Supplies</span>
+                <span>Beauty Products</span>
+                <span>Books</span>
+                <span>Electronics & Gadget</span>
+                <span>Travel Accessories</span>
+                <span>Fitness</span>
+                <span>Sneakers</span>
+                <span>Toys</span>
+                <span>Furniture</span>
+            </div>
+
+            <div class="flex foot-a2">
+                <div class="heading">About us</div>
+                <span>About shopcart</span>
+                <span>Careers</span>
+                <span>News & Blog</span>
+                <span>Help</span>
+                <span>Press Center</span>
+                <span>Shop by location</span>
+                <span>Shopcart brands</span>
+                <span>Affiliate & Partners</span>
+                <span>Ideas & Guides</span>
+            </div>
+
+            <div class="flex foot-a2">
+                <div class="heading">Services</div>
+                <span>Gift Card</span>
+                <span>Mobile App</span>
+                <span>Shipping & Delivery</span>
+                <span>Order Pickup</span>
+                <span>Account Signup</span>
+            </div>
+
+            <div class="flex foot-a2">
+                <div class="heading">Help</div>
+                <span>Shopcart Help</span>
+                <span>Returns</span>
+                <span>Track orders</span>
+                <span>Contact Us</span>
+                <span>feedback</span>
+                <span>Security & Fraud</span>
+            </div>
+        </div>
+
+        <div class="flex foot2">
+            <div class="flex info">
+                <div class="info-img flex "><img src="./assets/icons/briefcase.svg" alt=""></div>
+                <div>Become Seller</div>
+            </div>
+
+            <div class="flex info">
+                <div  class="info-img flex " ><img src="./assets/icons/gift.svg" alt=""></div>
+                <div>Gift Cards</div>
+            </div>
+
+            <div class="flex info">
+                <div  class="info-img flex " ><img src="./assets/icons/help-circle.svg" alt=""></div>
+                <div>Help Center</div>
+            </div>
+
+            <div>Terms of Service</div>
+            <div>Privacy & Policy</div>
+            <div>All Right reserved by Musemind <a href="https://musemind.agency/" target="_blank">ui/ux design</a> agency | 2022</div>
+        </div>
+    </div>
+</body>
+</html>
